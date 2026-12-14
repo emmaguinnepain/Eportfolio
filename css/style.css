@@ -226,3 +226,5 @@ footer.site-footer{margin-top:2rem;padding:2.4rem 0 1.6rem;background:var(--glas
 .pitch-text{display:grid;gap:.15rem}
 .pitch-text strong{font:700 1.2rem var(--font-heading)}
 .pitch-text span{font:400 .85rem var(--font-mono);color:var(--text-muted)}
+
+.side-img.tall{aspect-ratio:3/4;height:auto;max-height:none}
